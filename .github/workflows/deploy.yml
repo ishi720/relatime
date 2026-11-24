@@ -30,9 +30,6 @@ jobs:
 
       - name: Build
         run: npm run build
-        env:
-          # リポジトリ名をベースパスにする
-          NEXT_PUBLIC_BASE_PATH: /${{ github.event.repository.name }}
 
       # _next を Jekyll に無視させない
       - run: touch out/.nojekyll
