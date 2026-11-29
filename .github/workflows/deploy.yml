@@ -30,6 +30,9 @@ jobs:
 
       - name: Build
         run: npm run build
+        env:
+          # リポジトリの Settings > Secrets and variables > Actions > Variables で設定
+          SITE_URL: ${{ vars.SITE_URL }}
 
       # _next を Jekyll に無視させない
       - run: touch out/.nojekyll
